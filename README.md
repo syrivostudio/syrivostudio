@@ -6,6 +6,18 @@
 
 ハート、コイン、シールドなど24種類。SVG24点と透過PNG72点（64・128・256px）を収録した、SYRIVOの販売商品です。
 
+Game UI icons in SVG and transparent PNG. Product preview and store information are in Japanese.
+
+<a href="https://syrivo-studio-consult.frilledpenny64.chatgpt.site/hud#preview"><img src="https://syrivo-studio-consult.frilledpenny64.chatgpt.site/assets/hud-overview.svg" alt="HUD Essentials 24の収録図柄一覧。クリックすると購入前の見本へ進みます" width="640"></a>
+
+収録図柄の一覧です。画像から、背景・表示サイズを試せる見本へ進めます。
+
+| 画面の用途 | 収録図柄の例 |
+| --- | --- |
+| 体力・通貨 | ハート、シールド、コイン |
+| 持ち物・鍵 | バックパック、ボックス、鍵、ロック |
+| 操作・音 | 再生、一時停止、効果音、音楽 |
+
 - [購入前に背景・サイズを試す](https://syrivo-studio-consult.frilledpenny64.chatgpt.site/hud#preview) — 収録PNGのうち3種類を登録不要で確認できます。
 - [BOOTHの商品ページ](https://booth.pm/ja/items/9289374) — 内容、価格、利用条件をご確認ください。
 - [PNGとSVGの選び方](https://syrivo-studio-consult.frilledpenny64.chatgpt.site/game-ui-icon-guide) — 表示サイズや背景との相性を解説しています。
