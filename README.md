@@ -2,6 +2,16 @@
 
 ゲーム制作向けのUI素材と、小規模な業務ツールの試作を公開しています。
 
+## 制作・業務ノートと無料シート
+
+ゲームUIの設計・素材管理と、小さな店舗の見積・作業記録を扱う自社サイトの記事です。解説20本と、記入用の無料TXTシート8点を公開しています。
+
+- [ゲームUIの制作ノート](https://syrivo-studio-consult.frilledpenny64.chatgpt.site/notes#game) — HUD、ラベル、状態設計、素材の受け渡し。
+- [見積・作業管理のノート](https://syrivo-studio-consult.frilledpenny64.chatgpt.site/notes#business) — 依頼の聞き取り、見積範囲、追加作業、完了報告。
+- [無料の記入シート](https://syrivo-studio-consult.frilledpenny64.chatgpt.site/notes#worksheets) — 登録不要で保存し、自分の作業に合わせて記入できます。
+
+記入例は説明用です。無料シートにアイコンの販売素材は含まれません。
+
 ## ゲームUIアイコン — HUD Essentials 24
 
 ハート、コイン、シールドなど24種類。SVG24点と透過PNG72点（64・128・256px）を収録した、SYRIVOの販売商品です。
@@ -29,3 +39,4 @@ Game UI icons in SVG and transparent PNG. Product preview and store information 
 [制作物紹介・架空データでの試用・無料相談](https://syrivo-studio-consult.frilledpenny64.chatgpt.site/)
 
 見積・原価ツールの操作例を試せます。個別制作は準備中で、注文・入金は受け付けていません。
+
