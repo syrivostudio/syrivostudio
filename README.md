@@ -41,3 +41,9 @@ Game UI icons in SVG and transparent PNG. Product preview and store information 
 見積・原価ツールの操作例を試せます。
 
 [調整メニュー・料金目安・相談の流れ](https://syrivo-studio-consult.frilledpenny64.chatgpt.site/services) — Excel帳票やHTMLツールの小規模な調整について、無料の見積相談を受け付けています。正式な注文・決済は準備中です。
+
+### Excelの見積書見本
+
+<a href="https://syrivo-studio-consult.frilledpenny64.chatgpt.site/services/excel-estimate#sample"><img src="https://syrivo-studio-consult.frilledpenny64.chatgpt.site/assets/excel-estimate-sample.png" alt="Excel作例から出力した架空の見積書。クリックすると確認用PDFの案内へ進みます" width="640"></a>
+
+[見積書の画像と確認用PDFを見る](https://syrivo-studio-consult.frilledpenny64.chatgpt.site/services/excel-estimate#sample) — 既存のExcel作例をLibreOffice Calcで出力した架空データの見本です。登録不要で確認できます。帳票内の12,100円は架空の見積額で、調整サービスの料金ではありません。編集用Excelの配布や、Microsoft Excel・実機iPhoneでの動作確認を示すものではありません。
