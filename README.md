@@ -32,11 +32,12 @@ Game UI icons in SVG and transparent PNG. Product preview and store information 
 - [BOOTHの商品ページ](https://booth.pm/ja/items/9289374) — 内容、価格、利用条件をご確認ください。
 - [PNGとSVGの選び方](https://syrivo-studio-consult.frilledpenny64.chatgpt.site/game-ui-icon-guide) — 表示サイズや背景との相性を解説しています。
 
-商用利用・改変可、クレジット任意。生成AIを使用して制作しています。PNGの線色は濃紺で、明るい背景向けです。ゲームエンジンでの互換性は未検証です。販売素材はこのリポジトリでは配布していません。
+商用利用・改変可、クレジット任意。PNGの線色は濃紺で、明るい背景向けです。ゲームエンジンでの互換性は未検証です。販売素材はこのリポジトリでは配布していません。
 
 ## 業務ツールの試用と無料相談
 
 [制作物紹介・架空データでの試用・無料相談](https://syrivo-studio-consult.frilledpenny64.chatgpt.site/)
 
-見積・原価ツールの操作例を試せます。個別制作は準備中で、注文・入金は受け付けていません。
+見積・原価ツールの操作例を試せます。
 
+[調整メニュー・料金目安・相談の流れ](https://syrivo-studio-consult.frilledpenny64.chatgpt.site/services) — Excel帳票やHTMLツールの小規模な調整について、無料の見積相談を受け付けています。正式な注文・決済は準備中です。
